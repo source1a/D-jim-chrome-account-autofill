@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "账号密码快速填充",
+  "version": "1.1.0",
+  "description": "管理多组账号密码，并在登录页选择后一键填充。",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": {
+    "default_title": "账号密码快速填充",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html"
+}
